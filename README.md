@@ -6,6 +6,8 @@ Pricing of European options by **closed-form formula** (Black-Scholes) and by **
 simulation**, with a quantitative study of the convergence and of the gap to the analytical
 price, and three variance-reduction schemes.
 
+**Live demo:** https://pricing-lab-asloun.fly.dev (the first visit after a quiet period takes a few seconds: the machine sleeps when idle)
+
 Stack: Python · NumPy · SciPy · FastAPI · vanilla HTML/CSS/JS (SVG charts) · pytest · ruff · GitHub Actions
 
 ## Interactive app

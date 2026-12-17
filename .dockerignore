@@ -1,0 +1,15 @@
+# Files that must NOT be sent to Docker when building the image (smaller, faster, safer).
+.git
+.github
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+*.egg-info
+tests
+scripts
+reports
+.DS_Store
+.claude
+.env

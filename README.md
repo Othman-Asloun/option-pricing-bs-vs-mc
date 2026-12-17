@@ -97,12 +97,22 @@ reports/             generated figures and tables
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install -e ".[dev,app]"
+pip install -e ".[dev,app,reports]"
 pytest -q
 python scripts/convergence.py
 python scripts/robustness.py
 uvicorn optionpricing.api:app --reload
 ```
+
+### With Docker
+
+```bash
+docker compose up --build        # then open http://localhost:8000
+# older / Homebrew installs expose Compose as a standalone binary: docker-compose up --build
+```
+
+The image is built from the [Dockerfile](Dockerfile): slim Python 3.12, non-root user, health
+check on `/api/health`. CI builds it and probes the running container on every push.
 
 ```python
 from optionpricing import bs_call, mc_price_control_variate

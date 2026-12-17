@@ -1,0 +1,11 @@
+# Docker Compose describes how to run the container(s) with one command:
+#   docker compose up --build
+services:
+  app:
+    build: .
+    image: pricing-lab:latest
+    ports:
+      - "8000:8000"          # host:container -> open http://localhost:8000
+    environment:
+      PORT: "8000"
+    restart: unless-stopped
